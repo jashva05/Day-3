@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title> Indigo  Airlines — Book a Flight</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo">Welcome to Indigo Airlines</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="reservation.html" class="active">Book a Flight</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section class="reservation-section">
+      <h2>Flight Reservation</h2>
+      <form id="reservationForm" novalidate>
+        <label for="name">Full Name</label>
+        <input id="name" name="name" type="text" placeholder="Your full name" required>
+
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" placeholder="you@example.com" required>
+
+        <label for="destination">Destination</label>
+        <input id="destination" name="destination" type="text" placeholder="e.g., New York, Tokyo" required>
+
+        <label for="departure">Departure Date</label>
+        <input id="departure" name="departure" type="date" required>
+
+        <label for="return">Return Date (Optional)</label>
+        <input id="return" name="return" type="date">
+
+        <label for="passengers">Number of Passengers</label>
+        <input id="passengers" name="passengers" type="number" min="1" value="1" required>
+
+        <label for="class">Class</label>
+        <select id="class" name="class" required>
+          <option value="">Select Class</option>
+          <option value="economy">Economy</option>
+          <option value="business">Business</option>
+          <option value="first">First Class</option>
+        </select>
+
+        <div id="formError" class="error" role="alert" aria-live="assertive"></div>
+
+        <div class="form-actions">
+          <button type="submit" class="btn">Book Flight</button>
+          <button id="resetBtn" type="button" class="btn alt">Reset</button>
+        </div>
+      </form>
+
+      <div id="thankYou" class="thank-you visually-hidden" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
